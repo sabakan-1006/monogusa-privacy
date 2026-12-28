@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffaf0">
+<title>ものぐさ運動習慣｜運動不足が気になる人のためのiPhoneアプリ</title>
+<meta name="description" content="床での腕立て伏せが1回もできない？ それなら、壁に手をついて5回。今日できそうな運動を回数や時間と一緒に提案するiPhoneアプリです。初日はプラン登録なしで試せます。">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://sabakan-1006.github.io/monogusa-privacy/app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ものぐさ運動習慣｜腕立て伏せ、壁で5回から。">
+<meta property="og:description" content="「初心者向け」でもきつかった人へ。今日できそうな運動を、回数や時間と一緒に提案します。">
+<meta property="og:image" content="https://sabakan-1006.github.io/monogusa-privacy/app/first.png">
+<meta property="og:url" content="https://sabakan-1006.github.io/monogusa-privacy/app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@monogusa_app">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#11372c;--green:#006343;--paper:#fffcf5;--lime:#e2fc93}
+body{margin:0;color:var(--ink);background:var(--paper);font:100%/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-break:strict;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:5px}
+a:focus-visible{outline:3px solid #d36b00;outline-offset:4px}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%;height:auto}
+nav,footer,.wrap{width:min(1120px,90%);margin:auto}
+nav,footer,.brand,.links,.cta{display:flex;align-items:center}
+nav,footer{justify-content:space-between;gap:1rem;padding:1.1rem 0}
+.brand{gap:.65rem;font-size:clamp(.93rem,2vw,1.24rem);font-weight:800;letter-spacing:-.035em}
+.brand img{width:2.4rem;border-radius:24%}
+.links{gap:2rem;font-size:.93rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600}
+nav a:last-child{padding:.5em 1.15em;border:1px solid var(--green);color:var(--green);border-radius:3em}
+.hero{position:relative;isolation:isolate;max-width:1440px;margin:auto;overflow:hidden;background:#fef0d6}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;z-index:-1}
+.copy{padding:clamp(3rem,6vw,6rem) 0;width:51%;margin-left:max(5%,(100% - 1120px)/2)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:800;letter-spacing:-.055em;line-height:1.37}
+h1{font-size:clamp(3.2rem,5.65vw,5.15rem);margin:.24em 0 .32em}
+h1 span{color:var(--green);position:relative;isolation:isolate;display:inline-block}
+h1 span:after{content:"";position:absolute;inset:auto 9% .1em 0;height:.19em;z-index:-1;background:#ffd466;border-radius:100% 45% 75% 35%;transform:rotate(-1deg)}
+.eyebrow{font-weight:700;color:var(--green);font-size:clamp(.95rem,1.5vw,1.2rem)}
+.lead{max-width:25em;font-size:clamp(1rem,1.48vw,1.25rem);font-weight:550}
+.cta{width:fit-content;gap:1.5rem;background:var(--green);color:white;text-decoration:none;font-size:1.07rem;font-weight:700;margin:1.6rem 0 .6rem;padding:.87em 1.55em;border-radius:3rem}
+.cta:hover{background:#00442c;text-decoration:none}
+small{font-size:.84rem;display:block;line-height:1.7}
+.features{padding:clamp(3.6rem,7vw,7rem) 0}
+h2{font-size:clamp(1.9rem,3.5vw,3rem)}
+.features h2,.sub{text-align:center}
+.sub{margin:1rem auto 0;max-width:37em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:3.4rem}
+article{display:flex;flex-direction:column}
+article .pic{order:-1;overflow:hidden;background:#daefdd;aspect-ratio:1.2;border-radius:22px;display:flex;justify-content:center;align-items:flex-start}
+article:nth-child(2) .pic{background:#ffedba}
+article:nth-child(3) .pic{background:#c4e3cf}
+.pic img{width:66%;margin-top:8%;border:5px solid #18322b;border-radius:14% / 6.5%;box-shadow:0 8px 26px #102c252e}
+article:nth-child(2) img{margin-top:0;transform:translateY(-9%)}
+article:nth-child(3) img{width:73%}
+h3{font-size:clamp(1.28rem,2.2vw,1.65rem);margin:1.3rem 0 .6rem}
+article p{color:#36564a}
+.walk{position:relative;isolation:isolate;max-width:1440px;margin:auto;background:#fff1cd}
+.walk img{width:100%}
+.walk div{position:absolute;left:max(5%,(100% - 1120px)/2);top:15%;width:54%}
+.walk p{margin-top:1em}
+.price{max-width:730px;padding:clamp(3rem,6vw,5rem) 0}
+.price h2{margin-bottom:.6em}
+.price p+p{margin-top:1rem}
+.price strong{color:var(--green)}
+.price small{margin-top:1.1rem}
+footer{border-top:1px solid #cbdacd;flex-wrap:wrap;padding:2rem 0 3rem}
+footer .links{gap:.9rem 1.45rem;font-size:.88rem}
+@media(max-width:1000px){
+.hero>img{object-fit:fill}
+.copy{padding:3.5vw 0}
+h1{font-size:5.8vw}
+.lead{max-width:22em}
+.walk div{top:9%}
+.walk h2{font-size:3.3vw}
+.walk p{font-size:.92rem}
+}
+@media(max-width:760px){
+nav{padding:.8rem 0;gap:.4rem}
+.brand{gap:.4rem}
+.brand img{width:2rem}
+nav .links{font-size:.83rem}
+nav .links a:first-child{display:none}
+.hero{display:flex;flex-direction:column}
+.hero>img{position:relative;width:100%;height:auto;margin-top:-1.5rem;mask-image:linear-gradient(transparent,#000 20%)}
+.copy{padding:2.5rem 0 0;margin:0 auto;width:88%}
+h1{font-size:clamp(2.3rem,10.65vw,3.7rem)}
+.lead{max-width:27em}
+.cta{font-size:1rem;margin-top:1.2rem}
+small{font-size:.79rem}
+.features h2,.sub{text-align:left}.features h2{font-size:clamp(1.6rem,7.7vw,2.4rem);text-wrap:balance}.sub br{display:none}.lead{text-wrap:pretty}.hero>img{margin-top:0}
+.features,.price{width:88%}
+.steps{grid-template-columns:1fr;gap:2.6rem;margin-top:2.3rem}
+article .pic{max-height:350px}
+.pic img{max-width:285px}
+h3{margin-top:1rem;font-size:1.5rem}
+.walk div{position:static;width:88%;margin:auto;padding-top:2.5rem}
+.walk h2{font-size:clamp(1.78rem,7vw,2.1rem)}
+.walk p{font-size:1rem}
+.walk img{mask-image:linear-gradient(transparent,#000 16%);min-height:150px;object-fit:cover;object-position:right}
+}
+</style>
+</head>
+<body>
+<nav aria-label="ページ内ナビゲーション"><div class="brand"><img src="icon.png" alt="" width="400" height="400">ものぐさ運動習慣</div><div class="links"><a href="#how">どんなアプリ？</a><a href="#price">無料でできること</a></div></nav>
+<main>
+<section class="hero">
+<div class="copy">
+<p class="eyebrow">「初心者向け」でもきつかった人へ。</p>
+<h1>腕立て伏せ、<br><span>壁で5回から。</span></h1>
+<p class="lead">運動不足は気になる。でも、床で腕立て伏せは1回もできないかも。そんな日に、今日できそうな運動と回数を提案するiPhoneアプリです。</p>
+<a class="cta" href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%AE%E3%81%90%E3%81%95%E9%81%8B%E5%8B%95%E7%BF%92%E6%85%A3/id6839545158">App Storeで見る <span aria-hidden="true">↗</span></a>
+<small>iPhone用・ダウンロード無料・アプリ内課金あり</small>
+</div>
+<img src="room.png" width="1734" height="907" alt="日差しの入る部屋で、立ったまま壁に手をついて腕立て伏せをする様子">
+</section>
+<section class="wrap features" id="how">
+<h2>今日は、<wbr>ひとつできたら十分。</h2>
+<p class="sub">目指すのは、体を動かす習慣をつけること。<br>お湯が沸くまでのひと休みを、運動のきっかけにしてみませんか。</p>
+<div class="steps">
+<article><h3>できそうなものを選ぶ</h3><p>今日の候補から、ひとつ選びます。5回でもきつそうなら、「別の運動」をタップ。ほかの種目に替えられます。</p><div class="pic"><img src="exercise.png" alt="今日のおすすめに壁腕立て伏せが5回と表示された画面" loading="lazy" width="1206" height="2622"></div></article>
+<article><h3>きつさに合わせて調整</h3><p>動き方はイラストで確認。終わったら「やった」で記録します。「かなりきつい」と答えた日は、次の提案が軽めになります。</p><div class="pic"><img src="Guide.png" alt="膝つきプランクを15秒行うときの姿勢のガイド" loading="lazy" width="1206" height="2622"></div></article>
+<article><h3>サボっても、また今日から</h3><p>最初は15秒だった膝つきプランクが、今日は20秒。何日か休んでも、増えた5秒は「成長」画面で振り返れます。</p><div class="pic"><img src="Progress.png" alt="初回の15秒と自己ベストの20秒を比べられる画面。記録はサンプルです" loading="lazy" width="1206" height="2622"></div></article>
+</div>
+</section>
+<section class="walk"><div><h2>牛乳を買いに、<br>ちょっと早歩きで5分。</h2><p>いつもの買い物ついでに、有酸素運動も。<br>あとから手動で記録することもできます。</p></div><img src="walk.png" loading="lazy" width="2172" height="724" alt=""></section>
+<section class="wrap price" id="price"><h2>初日は、全部の運動を。</h2>
+<p>初めてアプリを開いた日は、<strong>日付が変わるまで</strong>プラン登録なしですべての運動を試せます。開いただけで課金されることはありません。</p>
+<p>翌日以降も、手動での記録、履歴や成長の確認、記録の書き出し・削除は無料です。新しいおすすめに沿って運動するには、自動更新の有料プランが必要です。</p>
+<p><strong>月額300円 または 年額2,400円（一括払い）</strong><br>どちらも機能は同じです。対象の方は初日の無料利用とは別に、プラン登録から2週間無料で試せます。</p>
+<small>プランは無料期間または契約期間の終了の24時間前までに解約しない限り自動更新されます。管理や解約はApple Accountのサブスクリプションから行えます。</small>
+<a class="cta" href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%AE%E3%81%90%E3%81%95%E9%81%8B%E5%8B%95%E7%BF%92%E6%85%A3/id6839545158">App Storeで見る <span aria-hidden="true">↗</span></a>
+<small>アカウント登録不要・広告なし。ヘルスケア連携と通知は任意です。</small>
+</section>
+</main>
+<footer><div class="brand"><img src="icon.png" alt="" width="400" height="400">ものぐさ運動習慣</div><div class="links"><a href="https://x.com/monogusa_app">X</a><a href="https://note.com/monogusa_app">note</a><a href="../">プライバシーポリシー</a><a href="../#contact">お問い合わせ</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a></div></footer>
+</body></html>
